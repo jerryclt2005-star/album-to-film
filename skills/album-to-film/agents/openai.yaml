@@ -1,0 +1,4 @@
+interface:
+  display_name: "相册成片 · Album to Film"
+  short_description: "从相册选片、分镜和插画重绘，一路制作带字幕和声音的动态短片"
+  default_prompt: "请用 $album-to-film 帮我挑选相册素材，编写分镜并制作一部可分享的动态绘本短片。"

@@ -1,0 +1,11 @@
+{
+  "title": "天黑以后，太阳去哪儿了？",
+  "ending": "还给你留了一点。",
+  "style": "暖色丝网印刷，纸张肌理，藏青色远景，琥珀色光源",
+  "cover": 2,
+  "shots": [
+    {"id":"P001","beat":"落日","caption":"先在水面上，铺了一条小路。","weight":1.55,"camera":"pull","fx":"water","at":[0.66,0.61],"enter":"open","foreground":"art/pines.png","art_note":"日轮中心在宽度 66%、高度 37%。背景不画前景松枝，单独绘制同画幅透明前景。","sound":"风与水"},
+    {"id":"P002","beat":"光点接力","caption":"拐过街角，变成一盏灯。","weight":1.16,"camera":"locked","fx":"light","at":[0.66,0.37],"enter":"cut","art_note":"街灯中心接上上一格的太阳。","sound":"远处的车铃"},
+    {"id":"P003","beat":"家","caption":"最后，落进了我的杯子。","weight":1.36,"camera":"push","fx":"steam","at":[0.484,0.49],"enter":"fade","art_note":"画热饮，保留杯口上方的空白。","sound":"茶杯落桌"}
+  ]
+}
