@@ -1,0 +1,24 @@
+# Build products, media projects and local environments
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.mp4
+*.zip
+*.wav
+*.mp3
+*.heic
+*.mov
+*.m4a
+*.log
+.env
+.env.*
+*.pem
+*.key
+projects/
+**/refs/
+**/sheets/
+**/art/
+**/audio/
+**/export/
+**/.building-*/
